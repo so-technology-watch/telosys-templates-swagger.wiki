@@ -1,19 +1,14 @@
-
 # Swagger - Telosys 3 Template
 
-This template is used by [Telosys](http://www.telosys.org/) to generate a swagger file (HAML or JSON) Swagger is a framework of API developer tools for the API Specification. You can find this template [here](https://github.com/so-technology-watch/telosys-templates-jsf).
+Use this [Telosys](http://www.telosys.org/) template to generate a working Swagger file (YAML or JSON) matching your entities specifications.  
+Swagger is a framework of API developer tools for the API Specification.
 
-## Installation
+## Generated files
 
-Refer to [Telosys Online Documentation](https://sites.google.com/site/telosystools/getting-started) to download and use the template.
+This template provides you with two kind of generated files :
+* ENTITY swagger Json file : this file can be used with [swagger io on line](https://swagger.io/swagger-ui/) or with local tools.  
+* ENTITY swagger Yaml file : this file can be used with [swagger editor on line](http://editor.swagger.io/#/) or with local tools.  
 
+#### Note
 
-## Template choise
-
-In this template you have dwo choise for option generate :
-* ENTITY swagger json : this file can be use in [swagger io on line](http://petstore.swagger.io/) or local tools
-* ENTITY swagger yaml : this file to use in [swagger editor on line](http://editor.swagger.io/#/) or local tools.
-
-#### note
-
-Télosys générator create a one file in `Json` or `Yaml` for any entity but swagger manages one file at a time. You must choose that it entity will be displayed with the swagger tool.
+Telosys generates a file for every entity but Swagger can only manage one file at a time. You must choose what entity will be displayed in the Swagger tool.
